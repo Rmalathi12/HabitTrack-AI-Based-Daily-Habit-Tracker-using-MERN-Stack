@@ -5,7 +5,7 @@ import HabitsPage from "../pages/HabitsPage";
 import Dashboard from "../pages/DashBoard";
 import AddHabitPage from "../pages/AddHabitPage";
 import CalendarPage from "../pages/CalenderPage";
-import ProfileDropdown from "../pages/Profile";
+import Profile from "../pages/Profile";
 import Settings from "../pages/Settings";
 import Analytics from "../pages/Analytics";
 
@@ -29,7 +29,7 @@ const AppRouter = createBrowserRouter([
   },
   { path: "/add-habit", element: <AddHabitPage /> },
   { path: "/calendar", element: <CalendarPage /> },
-  { path: "/profile", element: <ProfileDropdown /> },
+  { path: "/profile", element: <Profile /> },
   { path: "/settings", element: <Settings /> },
   { path: "/analytics", element: <Analytics /> },
 ]);
